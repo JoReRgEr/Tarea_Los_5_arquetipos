@@ -84,7 +84,7 @@ Los archivos CSV/JSON ya están incluidos en cada subcarpeta `datos/` para repro
 
 ## Autoría y licencia
 
-Autor: Jorge Luis Bolaño Perdomo - Estudiante de Comunicación de Ciencia de Datos (Tarea: Los 5 arquetipos)
+Autor: Jorge Luis Bolaño Perdomo - Estudiante de Ciencia de Datos (Tarea: Los 5 arquetipos)
 
 Este repositorio se publica bajo la licencia **MIT**. Se elige MIT porque es permisiva, breve y adecuada para trabajos académicos que desean permitir reuso, modificación y distribución sin restricciones copyleft. Los datos incluidos provienen de fuentes abiertas con sus propias licencias (indicadas arriba) y no forman parte de la licencia del código de este repo.
 
