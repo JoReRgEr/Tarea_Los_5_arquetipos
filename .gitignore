@@ -1,0 +1,56 @@
+# =============================================================================
+# .gitignore para proyecto de Jupyter / Python - 5 Data Stories
+# =============================================================================
+
+# --- Entornos virtuales de Python ---
+.venv/
+venv/
+env/
+ENV/
+.venv*/
+env*/
+
+# --- Caché y compilados de Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+checkpoints/
+*.nbconvert.py
+*.nbconvert.md
+*.nbconvert.html
+
+# --- Archivos de entorno y secretos ---
+.env
+.env.*
+!.env.example
+*.env
+
+# --- Archivos de sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Logs y temporales ---
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# --- Datos crudos pesados (opcional: descomentar si no se desean versionar)
+# data/raw/
+# *.csv
+# *.json
+
+# --- IDE ---
+.vscode/
+.idea/
+*.code-workspace

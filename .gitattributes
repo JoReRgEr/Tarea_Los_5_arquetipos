@@ -1,2 +1,19 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Notebooks de Jupyter: evitar conflictos de merge en celdas
+# Se recomienda instalar nbstripout para limpiar outputs antes de commitear:
+#   pip install nbstripout
+#   nbstripout --install
+*.ipynb diff=jupyter
+
+# Archivos binarios comunes: no intentar diffs de texto
+*.csv binary
+*.json binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
+*.xlsx binary
+*.pkl binary
